@@ -1,6 +1,6 @@
 # Welcome to the ReleaseEngineer wiki!
 
-For full documentation on installing and using Release Engineer, go to http://www.openmakesoftware.com/helpRE75/NetHelp/index.html
+For full documentation on installing and using Release Engineer, go to http://www.openmake.com/helpRE75/NetHelp/index.html
 
 # Road Map - Accepted Customer Enhancement Request
 January 2016/Release Engineer v.7.6.0
